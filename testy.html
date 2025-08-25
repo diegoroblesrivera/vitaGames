@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Test</title>
+</head>
+<body>
+    <h1>Probando JS</h1>
+    <form >
+        <input type="text" id="nombre">
+        <button onclick="loadModalData()">Enviar</button>
+    </form>
+    <h2 id="muestra"></h2>
+
+
+
+    <H3 id="res"></H3>
+    <script>
+
+    function loadModalData() {
+        var email = document.getElementById('nombre').value;
+        document.getElementById('muestra').textContent = email;
+
+    }
+
+        function suma() {
+        var sum , n1,n2;
+        n1 = prompt("Ingrese un numero:");
+        n2 = prompt("Ingrese otro numero:");
+        sum=parseInt(n1) + parseInt(n2);
+        console.log("El resultado de la suma es  "+ sum);
+        }
+        function resta() {
+var sum , n1,n2;
+n1 = prompt("Ingrese un numero:");
+n2 = prompt("Ingrese otro numero:");
+sum=parseInt(n1) - parseInt(n2);
+console.log("El resultado de la resta es  "+ sum);
+}
+        function multi() {
+var sum , n1,n2;
+n1 = prompt("Ingrese un numero:");
+n2 = prompt("Ingrese otro numero:");
+sum=parseInt(n1) * parseInt(n2);
+console.log("El resultado de la multiplicacion es  "+ sum);
+}
+        function division() {
+        var sum , n1,n2;
+        n1 = prompt("Ingrese un numero:");
+        n2 = prompt("Ingrese otro numero:");
+        sum=parseFloat(n1) / parseFloat(n2);
+        console.log("El resultado de la division es  "+ sum);
+        }
+
+        function ValidarEdad(){
+            edad = parseInt(prompt("Ingrese su edad:"));
+            while(edad<0){
+               edad = parseInt(prompt("Ingrese su edad:")); 
+            }
+            if (edad<18){
+               
+               document.getElementById("res").innerHTML = "Persona es menor de edad"; 
+            }
+            else{
+                if(edad>=18 && edad<65){
+                  console.log("Persona es ADULTO");  
+                  document.getElementById("res").innerHTML = "Persona es ADULTO";
+                }else{
+                    if(edad>=65 && edad<85){
+                    console.log("Persona es ADULTO MAYOR");  
+                    document.getElementById("res").innerHTML = "Persona es ADULTO MAYOR";
+                    }else{
+                        console.log("Persona es DE AÑOS DORADOS");
+                        document.getElementById("res").innerHTML = "Persona es DE AÑOS DORADOS";
+                    }
+                }    
+            }
+        }
+        
+        function llenarArray(){
+            var n1;
+            n1 = parseInt(prompt("Ingrese un numero:"));
+            const numeros = [1];
+            for (let i = 0; i < n1; i++) {
+                numeros.push(numeros[i]*1.1)
+            }
+            return numeros;
+        }
+        
+        // const fruits = ["Banana", "Orange", "Apple", "Mango"];
+        // let fruit = fruits[fruits.length - 1];
+        // console.log(fruit)
+
+        function dias_semana(){
+            n1 = parseInt(prompt("Ingrese un numero 1-7:"));
+            while(n1<1 || n1>7){
+                console.log("Numero no valido")
+                n1 = parseInt(prompt("Ingrese un numero 1-7:"));
+            }
+            const dias=["lunes", "martes", "miercoles", "jueves", "viernes", "sabado", "domingo"];
+          
+            console.log(dias[n1-1])
+        }
+
+      
+
+        function ordena_nums(){
+            const numeros = [100, 20, 5, 300, 1, 64];
+            numeros.sort(function(a, b) {
+            return a - b; // Orden ascendente
+            });
+            console.log(numeros); // Salida: [1, 5, 20, 100, 300]
+        }
+        
+        function mayus() {
+            var nombre = prompt("Ingrese su nombre:")
+            var apellido = prompt("Ingrese su apellido:")
+
+            return nombre.toUpperCase()+" "+apellido.toUpperCase();
+            
+        }
+
+       
+
+    </script>
+</body>
+</html>
